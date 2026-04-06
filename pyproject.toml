@@ -1,0 +1,23 @@
+[project]
+name = "ai-powered-content-concierge"
+version = "0.1.0"
+description = "AI Powered Content Concierge for 24-hour updates from user-preferred YouTube channels"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "feedparser>=6.0.12",
+    "imageio-ffmpeg>=0.6.0",
+    "markdown>=3.7.0",
+    "psycopg2-binary>=2.9.11",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+    "sqlalchemy>=2.0.44",
+    "youtube-transcript-api>=1.2.3",
+    "yt-dlp>=2026.2.10",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.1.0",
+]
